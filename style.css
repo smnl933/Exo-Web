@@ -1,0 +1,10 @@
+ table ,th,td {
+     border: solid 1px green;
+     border-collapse:collapse;
+     padding:2px;
+     text-align: center;
+
+
+
+
+}
